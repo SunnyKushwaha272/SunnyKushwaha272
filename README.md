@@ -137,7 +137,7 @@ A hybrid movie recommendation system that suggests similar movies using **TF-IDF
 
 **Tech Stack**
 
-## `Python` • `Streamlit` • `TF-IDF` • `Sentence Transformers` • `Scikit-Learn` • `Pandas`
+`Python` • `Streamlit` • `TF-IDF` • `Sentence Transformers` • `Scikit-Learn` • `Pandas`
 
 ## 📉 Customer Churn Prediction
 
